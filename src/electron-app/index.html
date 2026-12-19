@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'">
+<title>NIUBOYI · 矩阵工作台</title><link rel="stylesheet" href="style.css"></head>
+<body><aside><div class="brand"><b>N</b><div>NIUBOYI<small>矩阵工作台</small></div></div>
+<button id="all">▦　工作台首页</button><button id="add">＋　添加账号</button>
+<input id="search" placeholder="搜索账号或平台" aria-label="搜索账号或平台">
+<div id="list"></div><button id="fde" title="https://www.niuboyi.com/fde/"><strong>NIUBOYIAI FDE</strong> <span>GEO通用款工具送给大家使用</span><small>www.niuboyi.com/fde/　↗</small></button><footer>本地工作台　·　V1.1 <button id="help">使用帮助</button></footer></aside>
+<main><header><div><b id="name"></b><small id="site"></small></div><nav id="tools" hidden><button id="back">← 后退</button><button id="reload">刷新</button><button id="home">平台首页</button><button id="compose">去发布</button><button id="edit">管理账号</button><button id="close">关闭网页</button></nav></header>
+<section id="landing"><div class="hero"><small>NIUBOYI　 /　 CREATOR DESK</small><h1>创作平台工作台</h1><p>选择平台添加账号。登录后，点击「去发布」打开独立创作窗口。</p><div class="art"><i></i><i></i><i></i></div></div>
+<h2>选择创作平台</h2><div id="platforms"></div>
+<p class="hint">同一平台可重复添加。每个账号独立保存网站数据，登录有效期由平台决定。</p></section></main>
+<dialog id="modal"><form id="form"><h2 id="heading"></h2><label>平台<select id="platform"></select></label>
+<label>账号备注<input id="remark" placeholder="例如 子墨GEO" maxlength="32" required autocomplete="off"></label>
+<p>备注仅用于区分账号。请在平台页面完成登录。</p><p class="err" id="err"></p>
+<div class="actions"><button type="button" id="remove">移除账号</button><button type="button" id="cancel">取消</button><button id="save">保存并打开</button></div></form>
+<div id="guide"><h2>使用帮助</h2><p>选择平台并添加账号。一个备注对应一个独立登录环境，请核对平台域名和实际登录的账号。</p><p>点击左侧账号切换。彩色圆点只表示网页已打开。关闭网页可以释放内存，请先保存草稿。</p><p>先在主窗口完成登录，再打开创作窗口。实际发布由你在平台内确认。找不到编辑器时，请从平台首页进入。搜狐博客的旧登录入口可能不可用。</p><p>登录过期请在官方页面重新验证。管理账号可修改备注或清除该账号的本地网站数据。</p><p>账号数据保存在当前 Windows 用户目录。请勿将数据目录发给他人。不同账号共用本机网络。</p><button id="ok">知道了</button></div></dialog>
+<script src="ui.js"></script></body></html>
